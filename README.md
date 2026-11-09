@@ -36,6 +36,11 @@ Software Engineer with 15+ years of experience building backend systems, enterpr
 - Microsoft Azure, Azure Functions, Azure Blob Storage
 - Git, CI/CD, Docker
 
+**Workflow Automation**
+- n8n
+- Notion API
+
+
 ## 🎯 Professional Interests
 
 Backend Engineering | Software Architecture | Distributed Systems | Enterprise Application Development | API Design | Database Optimization
