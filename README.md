@@ -1,19 +1,19 @@
 # Hi 👋, I'm Salahuddin
 
-Software Engineer with 15+ years of experience building backend systems, enterprise applications, REST APIs, and database-driven solutions. My primary expertise is in **.NET/C#**, complemented by hands-on experience in **Node.js backend development** and modern full-stack technologies.
+Senior Software Engineer with 15+ years of experience in software development, primarily focused on .NET/C#, backend engineering, enterprise applications, REST APIs, and database-driven systems. I also have hands-on experience in Node.js backend development and modern full-stack technologies.
 
 ## 🧠 About Me
 
 - 💻 Experienced in .NET, ASP.NET Core, C#, and Node.js ecosystems
 - 🏗️ Interested in backend architecture, scalable systems, and microservices
-- ☁️ Experienced with enterprise applications, Azure services, and system integration
+- ☁️ Experienced with enterprise applications, Azure services, distributed applications, and system integration
 - 🔐 Interested in application security, authentication, and reliable data processing
-- 🤝 Value clean code, maintainable architecture, problem-solving, and knowledge sharing
+- 🤝 Value clean code, maintainable architecture, practical problem-solving, and knowledge sharing
 
 ## 🚀 Languages & Technologies
 
 **Backend & Programming**
-- C#, .NET, ASP.NET Core, Web API
+- C#, .NET, .NET Framework, ASP.NET Core, ASP.NET MVC, Web API, Entity Framework
 - Node.js, Express.js, TypeScript, JavaScript
 
 **Frontend**
@@ -23,22 +23,23 @@ Software Engineer with 15+ years of experience building backend systems, enterpr
 - Microsoft SQL Server, PostgreSQL, MongoDB, MySQL
 
 **Caching & Background Processing**
-- Redis, BullMQ
+- Redis, BullMQ, SignalR
 
 **Architecture & Integration**
-- REST APIs, Microservices, Enterprise Application Integration
-- SOLID Principles, CQRS
+- REST APIs, Microservices, BizTalk Server, Enterprise Application Integration
+- SOLID Principles, CQRS, SOAP, XML
 
 **Security**
-- JWT, OAuth, Authentication & Authorization
+- JWT, OAuth, LDAP, Authentication & Authorization
 
 **Cloud & DevOps**
-- Microsoft Azure, Azure Functions, Azure Blob Storage
+- Microsoft Azure, Azure Functions, Azure Blob Storage, Azure WebJobs
 - Git, CI/CD, Docker
 
 **Workflow Automation**
 - n8n
 - Notion API
+- REST API Integration
 
 
 ## 🎯 Professional Interests
